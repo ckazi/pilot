@@ -1,0 +1,42 @@
+{
+  "name": "Catacomb of Dark Omens - Floor 1",
+  "description": "Basic farming route for Spoiler in catacombs",
+  "loop": true,
+  "waypoints": [
+    {
+      "id": 1,
+      "x": 100,
+      "y": 85,
+      "action": "search",
+      "description": "Entrance area"
+    },
+    {
+      "id": 2,
+      "x": 115,
+      "y": 90,
+      "action": "search",
+      "description": "First corridor"
+    },
+    {
+      "id": 3,
+      "x": 130,
+      "y": 95,
+      "action": "search",
+      "description": "Main hall"
+    },
+    {
+      "id": 4,
+      "x": 140,
+      "y": 85,
+      "action": "search",
+      "description": "Side room"
+    },
+    {
+      "id": 5,
+      "x": 130,
+      "y": 75,
+      "action": "search",
+      "description": "Back corridor"
+    }
+  ]
+}

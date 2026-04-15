@@ -1,0 +1,39 @@
+# Skill mapping: skill_name -> hotkey
+# Adjust according to your in-game hotbar setup
+
+skills:
+  spoil:
+    key: "F1"
+    cast_time: 1.5        # seconds
+    cooldown: 0.0
+    description: "Spoil - marks mob for sweep"
+
+  sweep:
+    key: "F2"
+    cast_time: 1.0
+    cooldown: 0.0
+    description: "Sweeper - collects spoil from dead mob"
+
+  attack:
+    key: "F3"
+    cast_time: 0.0        # auto-attack, instant
+    cooldown: 0.0
+    description: "Attack / auto-attack toggle"
+
+  self_heal:
+    key: "F4"
+    cast_time: 0.5
+    cooldown: 10.0
+    description: "Healing potion or self-heal skill"
+
+  pickup:
+    key: "F5"
+    cast_time: 0.0
+    cooldown: 0.0
+    description: "Pick up loot from ground"
+
+  sit_stand:
+    key: "F8"
+    cast_time: 0.0
+    cooldown: 0.0
+    description: "Sit/stand toggle for resting"

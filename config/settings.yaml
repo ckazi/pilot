@@ -1,0 +1,80 @@
+window:
+  title: "Lineage 2"
+
+capture:
+  method: "mss"          # mss | dxcam
+  fps: 20
+  region: "game_window"  # game_window | fullscreen
+
+detection:
+  mode: "opencv"         # opencv | yolov8
+  yolo_model: "training/best.pt"
+  confidence: 0.65
+
+input:
+  backend: "pydirectinput"  # pydirectinput | sendinput | interception
+  mouse_speed: 0.3          # seconds per movement
+  delay_base: 0.1           # base delay between actions
+  delay_variance: 0.3       # +/-30%
+
+skills:
+  spoil: "F1"
+  sweep: "F2"
+  attack: "F3"
+  self_heal: "F4"
+  pickup: "F5"
+
+combat:
+  spoil_first: true
+  hp_potion_threshold: 70   # drink potion if HP < 70%
+  mp_potion_threshold: 30
+
+navigation:
+  route_file: "config/route_catacombs.json"
+  stuck_timeout: 5          # seconds without movement = stuck
+  search_rotations: 5       # camera rotations before switching waypoint
+
+safety:
+  pause_on_player: true
+  pause_duration: 30
+  afk_pause_interval: 900   # seconds between AFK pauses
+  afk_pause_duration: [5, 15]
+
+debug:
+  overlay: true
+  log_level: "INFO"
+  save_screenshots: false   # save screenshots for debug/dataset
+
+# UI coordinates (adjust for your resolution/UI setup)
+ui:
+  resolution: [1920, 1080]
+  player_hp_bar:
+    x: 0
+    y: 0
+    width: 200
+    height: 16
+  player_mp_bar:
+    x: 0
+    y: 20
+    width: 200
+    height: 16
+  target_hp_bar:
+    x: 0
+    y: 0
+    width: 180
+    height: 14
+  target_window:
+    x: 0
+    y: 0
+    width: 250
+    height: 80
+  minimap:
+    x: 1720
+    y: 0
+    width: 200
+    height: 200
+  character_name_zone:
+    x: 900
+    y: 450
+    width: 120
+    height: 30

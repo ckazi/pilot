@@ -1,0 +1,13 @@
+mss>=9.0
+opencv-python>=4.9
+numpy>=1.26
+pydirectinput>=1.0.4
+pywin32>=306
+pyyaml>=6.0
+loguru>=0.7
+keyboard>=0.13
+Pillow>=10.0
+# Optional (advanced features):
+# ultralytics>=8.1          # YOLOv8 detection mode
+# dxcam>=0.4                # GPU-accelerated screen capture (Windows)
+# easyocr>=1.7              # OCR for reading mob names
